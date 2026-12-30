@@ -198,6 +198,7 @@
     background-position:150% 0;
     -webkit-background-clip:text;background-clip:text;color:transparent;
   }
+  .name .ln:nth-child(3) span{font-size:clamp(1.7rem,5vw,4rem)}
   /* Имя выезжает из-под маски с лёгким наклоном, выпрямляющимся на ходу */
   .js .name .ln span{transform:translateY(115%) skewY(3deg)}
   .js .name.in .ln span{
@@ -337,10 +338,14 @@
   .gallery button{padding:0;border:0;background:none;cursor:zoom-in;aspect-ratio:3/4}
   .gallery img{height:100%;object-fit:contain}
 
+  .imes-layout{display:grid;grid-template-columns:144px minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:start}
+  .imes-logo{width:144px;height:auto}
+  @media(max-width:600px){.imes-layout{grid-template-columns:1fr;gap:1.2rem}.imes-logo{width:112px}}
+
   /* Клиенты: текст колонкой, картинка по центру под ним */
   .trust-text{max-width:46em}
   .trust-text p{color:var(--white)}
-  .trust .accent{
+  .trust .accent, #stroigroup .accent{
     margin-top:1.4rem;padding-left:1.1rem;border-left:2px solid var(--ember);
     font-family:var(--display);font-size:1.2rem;font-weight:600;letter-spacing:-.015em;line-height:1.4;color:var(--white);
   }
@@ -464,7 +469,7 @@
       </div>
       <div class="stats reveal" style="--i:6">
         <div class="stat"><b>25<i>+</i></b><span>лет в управлении активами и бизнес-процессами</span></div>
-        <div class="stat"><b>400<i>+</i></b><span>специалистов обучено применению ИИ</span></div>
+        <div class="stat"><b>500<i>+</i></b><span>специалистов обучено применению ИИ</span></div>
         <div class="stat"><b>7</b><span>программ ДПО для <span class="hl">«Алмаз-Антей»</span></span></div>
       </div>
     </div>
@@ -492,6 +497,19 @@
   </div>
 </section>
 
+<section id="imes">
+  <div class="wrap">
+    <div class="head reveal"><h2>Эксперт ИМЭС</h2></div>
+    <div class="imes-layout reveal">
+      <img class="imes-logo" src="img/imes-logo.svg" width="144" height="72" alt="Логотип ИМЭС">
+      <div class="trust-text">
+      <p class="reveal">Эксперт Института международных экономических связей по направлению «Педагогическое образование», профиль «Информатика».</p>
+      <p class="reveal"><a class="lnk" href="https://imes.su/abiturientam/napravleniya-podgotovki/44-03-01-pedagogicheskoe-obrazovanie/informatika/" target="_blank" rel="noopener">Подробнее о программе ↗</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="skills">
   <div class="wrap">
     <div class="head reveal"><h2>Компетенции</h2><span class="meta">02</span></div>
@@ -499,7 +517,7 @@
       <li class="row reveal"><span class="idx">01</span><span>Более 25 лет опыта управления активами и бизнес-процессами на территории всей РФ</span></li>
       <li class="row reveal"><span class="idx">02</span><span>Внедрение AI-инструментов в бизнес-процессы с фокусом на повышение эффективности и снижение операционных затрат</span></li>
       <li class="row reveal"><span class="idx">03</span><span>Разработка и запуск образовательных программ по нейросетям для предпринимателей, руководителей и команд, в том числе для людей с ОВЗ</span></li>
-      <li class="row reveal"><span class="idx">04</span><span>Обучено более 400 специалистов, предпринимателей и экспертов практическому применению ИИ</span></li>
+      <li class="row reveal"><span class="idx">04</span><span>Обучено более 500 специалистов, предпринимателей и экспертов практическому применению ИИ</span></li>
       <li class="row reveal"><span class="idx">05</span><span>Работа с образовательными организациями федерального уровня и участие в развитии цифровых компетенций</span></li>
       <li class="row reveal"><span class="idx">06</span><span>Участие в проектах с государственными структурами и промышленными компаниями, включая взаимодействие с Минобрнауки и <span class="hl">«Алмаз-Антей»</span></span></li>
       <li class="row reveal"><span class="idx">07</span><span>Проведение тренингов, стратегических сессий и индивидуальных программ обучения по ИИ</span></li>
@@ -536,7 +554,7 @@
       <article class="talk reveal">
         <div class="pics">
           <div class="ph"><img class="contain" src="img/gramota.webp" alt="Грамота" loading="lazy"></div>
-          <div class="ph"><img src="img/rao-forum.webp" alt="Выступление на форуме Российской академии образования" loading="lazy"></div>
+          <div class="ph"><img src="img/rao-photo.png" alt="На мероприятии Российской академии образования" loading="lazy"></div>
         </div>
         <div class="body"><h3>Российская академия образования</h3><p>«Преподавательские сообщества как устойчивая среда для развития цифровых компетенций».</p></div>
       </article>
@@ -544,6 +562,12 @@
         <div class="pics one"><div class="ph"><img src="img/radio-mediametrics.webp" alt="Эфир на радио Mediametrics" loading="lazy"></div></div>
         <div class="body"><h3><a class="lnk" href="https://radio.mediametrics.ru/intellectual_capital/75949/" target="_blank" rel="noopener">Эфир на радио Mediametrics ↗</a></h3><p>Рубрика «Интеллектуальный капитал», тема: ИИ-инструменты для научных исследований.</p></div>
       </article>
+    </div>
+
+    <h3 class="sub reveal">Хакатоны</h3>
+    <div class="rows">
+      <article class="row reveal" id="hack-rodnusha"><span class="idx">01</span><span><strong>«Роднуша» · Сколково</strong><br>Участники клуба создавали истории, образы и сценарии для российской семейной IP-вселенной «Роднуша» и национального героя. Автор проекта — Михаил Иванов; хакатон прошёл в Московском кластере видеоигр и анимации при поддержке «Архитектуры будущего». <a class="lnk" href="https://rodnusha-kalan.ru/" target="_blank" rel="noopener">О проекте ↗</a></span></article>
+      <article class="row reveal" id="hack-agent"><span class="idx">02</span><span><strong>«Агент перемен» · Казань</strong><br>Мы участвовали в качестве главных экспертов хакатона. Команды министерств и ведомств Татарстана разработали и внедрили более 160 ИИ-агентов для реальных рабочих задач.</span></article>
     </div>
 
     <h3 class="sub reveal">Сертификаты и благодарности</h3>
@@ -574,6 +598,18 @@
           <span class="snd-t">Включить звук</span>
         </button>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="stroigroup">
+  <div class="wrap">
+    <div class="head reveal"><h2>Стройгруп Инжиниринг</h2><span class="meta">Нефтегазовая отрасль</span></div>
+    <div class="trust-text">
+      <p class="reveal">Разработали систему для обработки производственных документов при строительстве трубопроводов. Она распознаёт рукописные записи, сверяет данные со справочниками, выявляет ошибки и формирует исполнительную документацию.</p>
+      <p class="reveal">Инженер проверяет результат и выявленные отклонения. Система формирует трассировку, журнал сварки и третий раздел общего журнала работ.</p>
+      <p class="accent reveal">До 21 млн рублей в год — расчётный потенциал экономии рабочего времени при пяти аналогичных потоках документов.</p>
+      <p class="reveal">Расчёт: 400 листов в месяц на поток, сокращение времени обработки с 40 до 5 минут и стоимость часа инженера 1 500 рублей. Результат предстоит подтвердить в процессе эксплуатации.</p>
     </div>
   </div>
 </section>
@@ -723,6 +759,6 @@
     sweep();
   })();
 </script>
-<script src="i18n.js?v=2"></script>
+<script src="i18n.js?v=3"></script>
 </body>
 </html>
